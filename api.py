@@ -18,6 +18,9 @@ app = FastAPI(
     version="1.0.0",
     description="Backend API for Android and PC clients.",
 )
+@app.get("/")
+def home():
+    return {"message": "Phishing Detection API is running 🚀"}
 
 # CORS (needed for Android / web)
 app.add_middleware(
